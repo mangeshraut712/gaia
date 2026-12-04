@@ -1,0 +1,22 @@
+----- BEFORE (main: rerun_question is not read, the card says only what it runs) -----
+  WRITE  Run this command?                                                
+                                                                          
+ git fetch origin main                                                    
+                                                                          
+ expires in 10 minutes                                                    
+                                                                          
+  y once · n/esc deny
+
+----- AFTER (this branch: the card says what was declined, and asks once) -----
+  WRITE  Run this command?                                                
+                                                                          
+ You declined `git fetch origin` earlier in this request. My next step to 
+ finish “tidy the repo” runs `git fetch origin main` another way:         
+                                                                          
+ I stopped instead of running it. Allow it once?                          
+                                                                          
+ git fetch origin main                                                    
+                                                                          
+ expires in 10 minutes                                                    
+                                                                          
+  y once · n/esc deny
