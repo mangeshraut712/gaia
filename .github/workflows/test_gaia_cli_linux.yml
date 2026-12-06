@@ -9,7 +9,7 @@ name: GAIA CLI Tests (Linux)
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, validate/cli-smoke-reply-budget ]
     paths:
       - '.github/workflows/test_gaia_cli_linux.yml'
       - '.github/actions/setup-venv/**'
